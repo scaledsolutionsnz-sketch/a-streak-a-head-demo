@@ -732,7 +732,7 @@ section{padding:72px 0;position:relative;scroll-margin-top:72px}
       <ul class="contact-rows">
         <li><span class="ic"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><a href="https://www.google.com/maps/search/?api=1&amp;query=A%20Streak%20A%20Head&amp;query_place_id=ChIJ8wpRGajE0qkRM0rcVQxrZoY" target="_blank" rel="noopener">448B Dee Street, Gladstone, Invercargill</a></li>
         <li><span class="ic"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><a href="tel:+6432182787">03 218 2787</a></li>
-        <li><span class="ic"><svg aria-hidden="true"><use href="#i-mail"/></svg></span><a href="#" id="emailText" data-gmail data-user="astreakahead" data-domain="xtra.co.nz" data-su="Appointment%20enquiry" data-body="Hi%20A%20Streak%20A%20Head%2C%0A%0AI%27d%20like%20to%20book%20an%20appointment.%0A%0AName%3A%0AService%3A%0APreferred%20stylist%3A%0APreferred%20days%20and%20times%3A%0A%0AThanks">Email the salon</a></li>
+        <li><span class="ic"><svg aria-hidden="true"><use href="#i-mail"/></svg></span><a href="mailto:astreakahead@xtra.co.nz?subject=Appointment%20enquiry&amp;body=Hi%20A%20Streak%20A%20Head%2C%0D%0A%0D%0AI%27d%20like%20to%20book%20an%20appointment.%0D%0A%0D%0AName%3A%0D%0AService%3A%0D%0APreferred%20stylist%3A%0D%0APreferred%20days%20and%20times%3A%0D%0A%0D%0AThanks" id="emailText">Email the salon</a></li>
         <li><span class="ic"><svg aria-hidden="true"><use href="#i-clock"/></svg></span><span>Tue to Thu 9am to 8pm · Fri 9am to 5pm · Sat 9am to 1pm · Closed Sun and Mon</span></li>
         <li><span class="ic"><svg aria-hidden="true"><use href="#i-cal"/></svg></span><a href="https://apps.kitomba.com/bookings/astreakahead" target="_blank" rel="noopener">Book online now</a></li>
       </ul>
@@ -746,7 +746,7 @@ section{padding:72px 0;position:relative;scroll-margin-top:72px}
       <p>Book online with your stylist, tap to call the salon, or open a ready-to-send email.</p>
       <a class="btn btn-primary" href="https://apps.kitomba.com/bookings/astreakahead" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg>Book online</a>
       <a class="btn btn-outline-light" href="tel:+6432182787"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call to book</a>
-      <a class="btn btn-outline-light" href="#" data-gmail data-user="astreakahead" data-domain="xtra.co.nz" data-su="Appointment%20enquiry" data-body="Hi%20A%20Streak%20A%20Head%2C%0A%0AI%27d%20like%20to%20book%20an%20appointment.%0A%0AName%3A%0AService%3A%0APreferred%20stylist%3A%0APreferred%20days%20and%20times%3A%0A%0AThanks"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email us to book</a>
+      <a class="btn btn-outline-light" href="mailto:astreakahead@xtra.co.nz?subject=Appointment%20enquiry&amp;body=Hi%20A%20Streak%20A%20Head%2C%0D%0A%0D%0AI%27d%20like%20to%20book%20an%20appointment.%0D%0A%0D%0AName%3A%0D%0AService%3A%0D%0APreferred%20stylist%3A%0D%0APreferred%20days%20and%20times%3A%0D%0A%0D%0AThanks"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email us to book</a>
     </div>
   </div>
 </section>
@@ -891,9 +891,7 @@ document.querySelectorAll('.vid-frame').forEach(function(f){
   });
 });
 
-// Gmail compose links (address built in JS from split parts so it is never in the HTML)
-document.querySelectorAll('a[data-gmail]').forEach(function(a){var to=a.getAttribute('data-user')+'@'+a.getAttribute('data-domain');a.href='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(to)+'&su='+(a.getAttribute('data-su')||'')+'&body='+(a.getAttribute('data-body')||'');a.target='_blank';a.rel='noopener';});
-var et=document.getElementById('emailText');if(et)et.textContent=et.getAttribute('data-user')+'@'+et.getAttribute('data-domain');
+var et=document.getElementById('emailText');if(et)et.textContent='astreakahead'+'@'+'xtra.co.nz';
 
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
